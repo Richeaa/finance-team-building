@@ -20,10 +20,10 @@ const rooms = [
   { room: 12, type: "Deluxe Balcony Twin", occupants: ["Ivana IVANA", "Teti Solihah"] },
   { room: 13, type: "Deluxe Balcony Twin", occupants: ["Ninit PRAPTINI", "Atika Saras Dewi"] },
   { room: 14, type: "Deluxe Balcony Twin", occupants: ["Caesilia OSE VIRGIYANTI", "Adetya Rianthie"] },
-  { room: 15, type: "Deluxe Room",        occupants: ["Rizka", "Dinar"] },
-  { room: 16, type: "Deluxe Balcony Twin", occupants: ["Shinta ANGELICA", "Nuraeni"] },
-  { room: 17, type: "Deluxe Balcony Twin", occupants: ["Hardiana Febrianti", "Louise STEPHANIE"] },
-  { room: 18, type: "Deluxe Balcony Twin", occupants: ["Hotmaria SIMANGUNSONG", "Muhammad AULIA ADNAN"] },
+  { room: 15, type: "Deluxe Room",        occupants: ["Dinar", "Shinta ANGELICA"] },
+  { room: 16, type: "Deluxe Balcony Twin", occupants: ["Nuraeni", "Hardiana Febrianti"] },
+  { room: 17, type: "Deluxe Balcony Twin", occupants: ["Louise STEPHANIE", "Hotmaria SIMANGUNSONG"] },
+  { room: 18, type: "Deluxe Balcony Twin", occupants: ["Muhammad AULIA ADNAN"] },
   { room: 19, type: "Deluxe Balcony Twin", occupants: ["Budi SETIAWAN", "Bachtiar KUSUMA ATMAJA"] },
 ];
 
